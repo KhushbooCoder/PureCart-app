@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run PureCart on Android",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"-d",
+				"ZA223JVC9V"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
